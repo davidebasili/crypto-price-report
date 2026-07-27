@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+crypto_report.xlsx
+test_report.xlsx
